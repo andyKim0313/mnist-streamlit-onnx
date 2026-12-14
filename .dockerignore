@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.git/
+.gitignore
+.DS_Store
+*.zip
+*.pdf
+models/*.onnx
+saved_images/
+submission/
